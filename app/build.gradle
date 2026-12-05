@@ -1,0 +1,12 @@
+plugins { id 'com.android.application' }
+android {
+    namespace 'com.ljworld.game'
+    compileSdk 35
+    defaultConfig {
+        applicationId 'com.ljworld.game'
+        minSdk 26
+        targetSdk 34
+        versionCode 1
+        versionName '1.0'
+    }
+}
